@@ -8,7 +8,7 @@ The main objective of this project is to establish communication between differe
 
 ## Network Topology
 
-![Network Topology](Image/Network-Topology.png)
+![Network Topology](Images/Network-Topology.png)
 
 ## Project Objectives
 
